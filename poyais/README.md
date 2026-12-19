@@ -83,7 +83,7 @@ These are comedy framing, not claims:
 - "Thought leadership.", "We closed a round.", "Series A", "Community-led funding.", "first users", "to experience the product", "There was a learning opportunity.", "Churn was high.", "So I pivoted.", "Same country, new investors.", "That's called delegation.", "Key takeaway".
 - "Relaunch" as a business term.
 - Anything said by the Founder is a joke voice. The historical MacGregor is not known to have spoken these lines.
-- The courtroom, the settler with a suitcase, the ships and the empty shore are illustrations.
+- The courtroom, the settler with a suitcase, the ships and the empty shore are AI-generated illustrations, labelled "Illustration" on screen.
 
 ## 6. Images and music
 
@@ -98,7 +98,7 @@ The narration voice is synthetic. All images and sounds credited below appear in
 | "One Dollar, Bank of Poyais", unissued note, 1820s | National Numismatic Collection, National Museum of American History, Smithsonian Institution; scan via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bank_of_Poyais-1_Hard_Dollar_(1820s)_SCAM.jpg | Commons: public domain (PD-1923), with a fall-back CC BY-SA 4.0 for the photographer. The museum's own page was not read. |
 | Strangeways, *Sketch of the Mosquito Shore, Including the Territory of Poyais* (Edinburgh, 1822): title page and page 3 | Library of Congress copy, via the Internet Archive: https://archive.org/details/sketchofmosquito00stra | Published 1822. Item metadata: "The Library of Congress is unaware of any copyright restrictions for this item." |
 | "New Stock Exchange", Rowlandson and Pugin, 1809 (*Microcosm of London*, plate 75) | The Metropolitan Museum of Art, object 744584, accession 59.533.1671(45): https://www.metmuseum.org/art/collection/search/744584 | Met Open Access (public domain, CC0 policy). |
-| Five scenes marked "Illustration": open sea, two ships, the empty shore, a French courtroom, emigrants boarding a ship | New artwork made for this video | Ours. They are not historical documents and show no real person's likeness (figures are seen from behind or far away). |
+| Five scenes marked "Illustration": open sea, two ships, the empty shore, a French courtroom, emigrants boarding a ship | AI-generated illustrations made for this video | Ours. They are labelled "Illustration" on screen. They are not historical documents and show no real person's likeness (figures are seen from behind or far away). |
 
 ### Music
 
