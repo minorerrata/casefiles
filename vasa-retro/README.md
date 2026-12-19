@@ -2,7 +2,7 @@
 
 Video: Not yet published (about 76 seconds). The narration voices are synthetic; the end card says "Stamps are sourced. Voices are synthetic. Sources in the description."
 
-Times below are approximate video times (minutes:seconds). "ARCHIVE" cards and the red stamps are the factual layer; the "Facilitator" lines, the retro board and its sticky notes are the satirical voice of a fictional sprint retrospective. Several facts rest on secondary sources only, because the Vasa Museum's inquest page could not be opened by our fetcher (HTTP 404); they are flagged below. Two are marked **Under check**.
+Times below are approximate video times (minutes:seconds). "ARCHIVE" cards and the red stamps are the factual layer; the "Facilitator" lines, the retro board and its sticky notes are the satirical voice of a fictional sprint retrospective. Several facts rest on secondary sources only, because the Vasa Museum's inquest page could not be opened when we checked (the page returned an error); they are flagged below. Two are marked **Under check**.
 
 ## 1. The story in five lines
 
@@ -37,13 +37,13 @@ Sources are numbered as in section 7.
 | 0:43 | "So the test didn't fail." "It was stopped." "Before it could fail." | Satire, with a fact | "It was stopped" follows the row above. The ship did list badly in the test, so "the test didn't fail" is a joke, not a claim. |
 | 0:47 | "Great teamwork."; stickies "QA: done", "0 failed tests" | Satire | Sarcastic party with emoji artwork, confetti and applause. |
 | 0:49 | "Any process learnings?" | Satire | |
-| 0:51 | "ARCHIVE The carpenters used two kinds of ruler. A Swedish foot: twelve inches. An Amsterdam foot: eleven."; labels "Swedish foot = 12 inches", "Amsterdam foot = 11 inches"; stamp "TRUE." (0:57) | Source 3 | The World quotes Fred Hocker of the Vasa Museum: Swedish feet of twelve inches and Amsterdam feet of eleven. **Wording note.** The source says four rulers were found aboard, two of each kind; "the carpenters used" is slightly broader than "were found on board". See section 4. |
+| 0:51 | "ARCHIVE The carpenters used two kinds of ruler. A Swedish foot: twelve inches. An Amsterdam foot: eleven."; labels "Swedish foot = 12 inches", "Amsterdam foot = 11 inches"; stamp "TRUE." (0:57) | Source 3 | The World quotes Fred Hocker of the Vasa Museum: Swedish feet of twelve inches and Amsterdam feet of eleven. **Wording note.** The World: four rulers the workmen had used, two of each kind. |
 | 0:58 | "I love diversity."; sticky "diverse units" | Satire | A joke on mixed units. Nothing in the video says the rulers sank the ship. |
 | 1:00 | "Action items!" Ticket "VASA-1628, Root cause", "Owner: —" | Satire | |
 | 1:03 | Ticket line "Master shipwright · d. 1627" | Sources 5, 6 | Second-hand: the master shipwright died the year before the ship sailed (Discover; the Carnegie Mellon page gives spring 1627; Wikipedia, pointer only, gives 1627). |
-| 1:03 | "ARCHIVE The inquest asked whose fault it was. The answer: "Only God knows."" Label ""Only God knows." as reported from the inquest" | Sources 1, 2, 6; Wikipedia (pointer only) | Second-hand. The phrase is in all of them, but the speaker differs, so the video leaves the speaker unnamed. The record is Swedish, so the English is a translation. |
+| 1:03 | "ARCHIVE The inquest asked whose fault it was. The answer: "Only God knows."" Label ""Only God knows." as reported from the inquest" | Sources 2, 6; Wikipedia (pointer only) | Second-hand. The phrase is in all of them, but the speaker differs, so the video leaves the speaker unnamed. The record is Swedish, so the English is a translation. |
 | 1:08 | "Great. Owner: God." Ticket field "Owner: God" | Satire | |
-| 1:11 | "ARCHIVE Nobody was ever punished."; stamp "TRUE. NEVER PUNISHED." (1:12) | Sources 1, 4, 5 | Irish Times: the Royal Council held no one responsible; the museum audio-guide excerpt says nobody was punished. The stamp is on this line, not on the quotation. See section 4. |
+| 1:11 | "ARCHIVE Nobody was ever punished."; stamp "TRUE. NEVER PUNISHED." (1:12) | Sources 4, 5, 6 | Irish Times: the Royal Council held no one responsible; the museum audio-guide excerpt says nobody was punished. The stamp is on this line, not on the quotation. See section 4. |
 | 1:13 | "Let's take that offline." Label "Illustration" | Satire | |
 | 1:14 | "Stamps are sourced. Voices are synthetic. Sources in the description." | Disclosure | |
 
@@ -51,7 +51,7 @@ Sources are numbered as in section 7.
 
 | Quote | Where used | Source |
 |---|---|---|
-| "Only God knows" | On screen and spoken at 1:03-1:08, as "reported from the inquest" | Sources 1, 2, 6 (second-hand; English translation; speaker differs between sources) |
+| "Only God knows" | On screen and spoken at 1:03-1:08, as "reported from the inquest" | Sources 2, 6 (second-hand; English translation; speaker differs between sources) |
 | "only 1,300 metres" | Paraphrased at 0:05 as "1,300 metres" | The Irish Times (source 4) |
 | "10th of August 1628" | Paraphrased at 0:00 | Vasa Museum FAQ (source 1) |
 | Swedish feet "divided into twelve inches"; Amsterdam feet "which had eleven inches in a foot" | Paraphrased at 0:51-0:57 | The World (source 3), Fred Hocker |
@@ -60,15 +60,15 @@ The Facilitator's other lines, the sticky notes and the ticket fields are invent
 
 ## 4. What is disputed or uncertain
 
-- **Number of crossings (under check).** Sources say three (Wikipedia), "a few trips" (a museum excerpt) or "three rounds" (other accounts). The video says "a few". The museum's inquest page refused our fetcher, so the figure has not been confirmed from it.
+- **Number of crossings (under check).** Sources say three (Wikipedia), "a few trips" (a museum excerpt) or "three rounds" (other accounts). The video says "a few". The museum's inquest page could not be opened when we checked (the page returned an error), so the figure has not been confirmed from it.
 - **Number of sculptures (under check).** About 700 (Irish Times) or close to 500 (Wikipedia). The video says "hundreds".
 - **The death toll.** The museum gives about 30 to 50. The video says "about thirty", the low end, in a card that also says "About". It is not stated on screen as a range.
-- **Second-hand facts.** The test (thirty men, stopped, capsize fears, the quay), the shipwright's death in 1627 and the inquest answer rest on secondary sources. The Vasa Museum's own inquest page returned 404 to our fetcher, and its audio-guide transcript was seen only as a search excerpt. We have the text of those pages only as excerpts.
+- **Second-hand facts.** The test (thirty men, stopped, capsize fears, the quay), the shipwright's death in 1627 and the inquest answer rest on secondary sources. The Vasa Museum's own inquest page returned an error when we checked, and its audio-guide transcript was seen only as a search excerpt. We have the text of those pages only as excerpts.
 - **"Only God knows".** A paraphrase in every source, attributed to different people. The video does not name the speaker and labels the line as reported.
-- **"Nobody was ever punished".** The video ties this to the outcome of the inquest. One person was imprisoned and questioned in the aftermath (the ship's captain, according to our fact check, which did not give a link for that detail). If challenged, "no one was found guilty" is the safer wording.
-- **The rulers.** The video presents them as a fact about the builders' tools. Nothing says they sank the ship; the sinking is usually put down to a top-heavy design. "The carpenters used two kinds of ruler" is slightly broader than the source (four rulers found aboard, two of each).
+- **"Nobody was ever punished".** The video ties this to the outcome of the inquest. The captain, Söfring Hansson, was taken for questioning straight after the sinking (Wikipedia, pointer only); nobody was found guilty.
+- **The rulers.** The video presents them as a fact about the builders' tools. Nothing says they sank the ship; the sinking is usually put down to a top-heavy design. The source says four rulers the workmen used were found, two of each.
 - **Where the king was.** Sources differ (Poland or Prussia); the video does not say.
-- **Source quality.** The Carnegie Mellon page is a management case study with no citations of its own and is treated as secondary. The Discover article could not be fetched again by our tools (HTTP 403).
+- **Source quality.** The Carnegie Mellon page is a management case study with no citations of its own and is treated as secondary. The Discover article could not be opened again when we checked (the page returned an error).
 
 ## 5. Jokes vs facts
 
@@ -78,7 +78,7 @@ These are comedy framing, not claims. The modern office and agile language is th
 - "We shipped a warship!", "Shipped!", "floated (initially)", "Great teamwork.", "I love diversity.", "Great.", "Owner: God.", "Let's take that offline."
 - "So the test didn't fail." and "Before it could fail." are jokes, not claims about the test.
 - Anything said by the Facilitator is a joke voice. The Vasa's people are not known to have said these lines.
-- The two ships and the harbour are AI-generated illustrations, labelled "Illustration" on screen (three labels in all: at 0:00, 0:26 and 1:13). The stability diagram and the rulers are drawings, marked "not to scale" where it matters.
+- The ship and the harbour are AI-generated illustrations, labelled "Illustration" on screen (three labels in all: at 0:00, 0:26 and 1:13). The stability diagram and the rulers are drawings, marked "not to scale" where it matters.
 
 ## 6. Images and music
 
@@ -112,7 +112,7 @@ Stamps, gavel, page turns, creaks and interface sounds: Kenney.nl (https://kenne
 ## 7. Further reading
 
 1. Vasa Museum, "The Ship & its History" FAQ: https://faq.vasamuseet.se/category/45?lang=en
-2. Vasa Museum, "The Inquest": https://www.vasamuseet.se/en/explore/vasa-history/inquest (returned 404 to our fetcher; used only through search excerpts)
+2. Vasa Museum, "The Inquest": https://www.vasamuseet.se/en/explore/vasa-history/inquest (returned an error when we checked; used only through search excerpts)
 3. The World (PRX), 15 Aug 2013, Fred Hocker on the rulers: https://theworld.org/stories/2013/08/15/swedish-preservationists-document-likely-cause-sinking-ancient-sailing-ship
 4. The Irish Times, 16 May 2023: https://www.irishtimes.com/world/europe/2023/05/16/the-vasa-was-one-of-the-most-powerful-ships-in-the-world-for-about-20-minutes
 5. Discover Magazine: https://www.discovermagazine.com/the-vasa-warship-sank-after-only-25-minutes-of-sailing-taking-30-lives-with-47131
