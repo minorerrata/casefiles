@@ -7,7 +7,7 @@ Each video on [Thrilled to Share](https://www.youtube.com/@thrilledtoshare) is c
 | Video | Case file | Video link |
 |---|---|---|
 | Poyais | [poyais/](poyais/README.md) | https://www.youtube.com/shorts/HafdCP2TxAQ |
-| The Keely motor | [keely-motor/](keely-motor/README.md) | VIDEO_LINK_PENDING |
+| The Keely motor | [keely-motor/](keely-motor/README.md) | Not yet published. |
 
 ## Reporting an error
 

@@ -1,6 +1,6 @@
 # Case file: The Keely motor
 
-Video: VIDEO_LINK_PENDING (about 56 seconds). The narration voices are synthetic; every frame says "True story · synthetic voices".
+Video: Not yet published (about 56 seconds). The narration voices are synthetic; every frame says "True story · synthetic voices".
 
 Times below are approximate video times (minutes:seconds). "Archive" lines and the red stamps are the factual layer; the "Founder" lines are the satirical voice of a fictional social-media post.
 
@@ -36,6 +36,7 @@ Times below are approximate video times (minutes:seconds). "Archive" lines and t
 | 0:35 | "Then they took up the floor." | Sources 1, 2 | Searched in January 1899 under the auspices of the Philadelphia Press; "Every bit of flooring was ripped up" (2). |
 | 0:37 | "Under it: a three-ton steel sphere." Chips "40 inches across", "6,625 pounds (three tons)", "Scientific American, 4 Feb 1899" | Source 2 | "A steel sphere forty inches in diameter, weighing 6,625 pounds, was found embedded in a pit underneath a trap." The photograph's caption is "Three-ton Sphere Discovered Under the Building". 6,625 lb is a little over three short tons; "three-ton" is the magazine's own label. |
 | 0:40 | "And tubes in the walls." Label "brass tubes, hidden in the brickwork, as inferred by the investigators" | Sources 1, 2 | "Hidden in the brick wall, a quantity of small brass tubing" (1); hidden "in the brickwork, which had been removed and reset" (2). The drawing of a line from sphere to engine is an inference; the sources do not show an intact connection. See section 4. |
+| 0:42 | Label "to the engine upstairs" | Source 2 | Scientific American, 4 Feb 1899, describes a hole in the sphere "the proper size for connecting with one of the small brass tubes connecting with the second story", while the tubing's other end "was broken off". |
 | 0:42 | "The conclusion: compressed air." Stamp "COMPRESSED AIR. The investigators' conclusion, 1899" | Sources 1, 2, 3 | An inference from the tank and the tubes, not a court finding. |
 | 0:44 | Receipt "THE KEELY MOTOR FRAUD. Scientific American, 28 Jan 1899" | Source 1 | The headline is the magazine's own opinion, shown as a quotation. |
 | 0:45 | "Technically, that's the back end." Chips "FRONT END", "BACK END" | Satire | |
@@ -104,9 +105,9 @@ Stamps, gavel, page turns, coins and creaks: Kenney.nl (https://kenney.nl/assets
 1. "The Keely Motor Fraud", Scientific American, 28 Jan 1899, p. 59: https://archive.org/details/scientific-american-1899-01-28
 2. "Investigations at the Keely Laboratory", Scientific American, 4 Feb 1899, pp. 72-73: https://archive.org/details/scientific-american-1899-02-04
 3. Daniel W. Hering, *Foibles and Fallacies of Science* (1924), pp. 91-96: https://archive.org/details/foiblesandfallac029520mbp
-4. Julius Moritzen, "The Extraordinary Story of John Worrell Keely", The Cosmopolitan, April 1899, p. 637: https://archive.org/details/sim_cosmopolitan_1899-04_26_6
+4. Julius Moritzen, "The Extraordinary Story of John Worrell Keely", The Cosmopolitan, April 1899 (quart-of-water remark on p. 637): https://archive.org/details/sim_cosmopolitan_1899-04_26_6
 5. Park Benjamin, "The Persistence of the Keely Motor", The Forum, June 1886, p. 359: https://archive.org/details/theforum01newy
-6. *Commonwealth v. Perkins*, 124 Pa. 36, 16 A. 525 (Supreme Court of Pennsylvania, 28 Jan 1889): the contempt case, in the court's own opinion.
+6. *Commonwealth v. Perkins*, 124 Pa. 36, 16 A. 525 (Supreme Court of Pennsylvania, 28 Jan 1889): the contempt case, in the court's own opinion: https://static.case.law/pa/124/cases/0036-01.json
 7. Mrs Bloomfield H. Moore, *Keely and His Discoveries* (1893), a supporter's account: https://www.gutenberg.org/ebooks/56332
 
 Nothing here is financial advice.

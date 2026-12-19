@@ -23,7 +23,7 @@ Times below are approximate video times (minutes:seconds). "Founder" lines are t
 | 0:04 | Header "Gregor MacGregor, Cazique of Poyais · Founder", chip "General (ret.)", "#OpenToInvestment" | Sources 1, 2, 3 | Cazique: (3). "General of Division in the Army of Venezuela and New Granada": (2). "Founder" and the hashtag are satire. |
 | 0:04 | "GENUINE · frontispiece · 1822" (portrait plate, engraved after a painting by J. S. Rochard) | Source 4 | The plate reads "Painted by J.S. Rochard, Engraved by W.H. Lizars". Image rights: section 6. |
 | 0:04 | "Thrilled to share what I learned." | Satire | The channel's running joke. |
-| 0:04 | "The land was real. The country was not." | Sources 1, 3 | He held a title over more than 33,000 square kilometres (3); History.com says "some 8 million acres" (1). The stamp caveat appears about 2 seconds after the first "TRUE." stamp. |
+| 0:04 | "The land was real. The country was not." | Sources 1, 3 | He held a title over more than 33,000 square kilometres (3); History.com says "some 8 million acres" (1). The stamp caveat appears about 3 seconds after the first "TRUE." stamp. |
 | 0:06 | "I named it Poyais." | Not in sources 1-4; Wikipedia (pointer only): https://en.wikipedia.org/wiki/Gregor_MacGregor | Fact check: true per Wikipedia, which says he named the area after the Paya people; no primary source was opened. |
 | 0:08 | "I gave it a flag" | Source 1 | History.com: "a national flag, charts and maps". |
 | 0:08 | "a currency"; slip "GENUINE · Poyais dollar · 1820s" | Sources 1, 2 | History.com: Poyais dollars "printed in Scotland". The note shown is an unissued one-dollar note (section 6). |
@@ -83,7 +83,7 @@ These are comedy framing, not claims:
 - "Thought leadership.", "We closed a round.", "Series A", "Community-led funding.", "first users", "to experience the product", "There was a learning opportunity.", "Churn was high.", "So I pivoted.", "Same country, new investors.", "That's called delegation.", "Key takeaway".
 - "Relaunch" as a business term.
 - Anything said by the Founder is a joke voice. The historical MacGregor is not known to have spoken these lines.
-- The courtroom, the settler with a suitcase, the ships and the empty shore are AI-generated illustrations, labelled "Illustration" on screen.
+- The open sea, the two ships, the empty shore, the French courtroom and the emigrants boarding a ship (the settler with a suitcase) are AI-generated illustrations, labelled "Illustration" on screen (six labels in all, over these five scenes).
 
 ## 6. Images and music
 
@@ -93,12 +93,12 @@ The narration voice is synthetic. All images and sounds credited below appear in
 
 | Item | Source | Licence / rights |
 |---|---|---|
-| Frontispiece sheet and portrait plate, "His Highness Gregor Cazique of Poyais", engraved by W. H. Lizars after J. S. Rochard, 1822 | John Carter Brown Library, Brown University (https://jcb.lunaimaging.com/luna/servlet/iiif/JCB~1~1~6422~9850001) | The 1822 print is public domain by age. Licence of the library's scan: **under review**. The library's site-wide terms (https://jcblibrary.org/permissions/) say its digital items are CC BY with the credit "Courtesy of the John Carter Brown Library"; the item page itself could not be read. |
-| "A Map of Mosquitia and the Territory of Poyais with the Adjacent Countries", W. H. Lizars, Edinburgh, 1822 | John Carter Brown Library scan, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_map_of_Mosquitia_and_the_territory_of_Poyais_with_the_Adjacent_Countries,.jpg | The 1822 map is public domain by age. Licence of the scan: **under review** (the Commons page tags the scan CC BY-SA 4.0; the library's own terms say CC BY). |
+| Frontispiece sheet and portrait plate, "His Highness Gregor Cazique of Poyais", engraved by W. H. Lizars after J. S. Rochard, 1822 | John Carter Brown Library, Brown University (https://jcb.lunaimaging.com/luna/servlet/iiif/JCB~1~1~6422~9850001) | 1822 print: public domain by age. Scan: Courtesy of the John Carter Brown Library, CC BY 4.0 under the library's site-wide terms (https://jcblibrary.org/permissions/; the item page could not be read). **Licence under review.** |
+| "A Map of Mosquitia and the Territory of Poyais with the Adjacent Countries", W. H. Lizars, Edinburgh, 1822 | John Carter Brown Library scan, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_map_of_Mosquitia_and_the_territory_of_Poyais_with_the_Adjacent_Countries,.jpg | 1822 map: public domain by age. Scan: John Carter Brown Library, via Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The library's own terms say CC BY 4.0. **Licence under review.** |
 | "One Dollar, Bank of Poyais", unissued note, 1820s | National Numismatic Collection, National Museum of American History, Smithsonian Institution; scan via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bank_of_Poyais-1_Hard_Dollar_(1820s)_SCAM.jpg | Commons: public domain (PD-1923), with a fall-back CC BY-SA 4.0 for the photographer. The museum's own page was not read. |
 | Strangeways, *Sketch of the Mosquito Shore, Including the Territory of Poyais* (Edinburgh, 1822): title page and page 3 | Library of Congress copy, via the Internet Archive: https://archive.org/details/sketchofmosquito00stra | Published 1822. Item metadata: "The Library of Congress is unaware of any copyright restrictions for this item." |
 | "New Stock Exchange", Rowlandson and Pugin, 1809 (*Microcosm of London*, plate 75) | The Metropolitan Museum of Art, object 744584, accession 59.533.1671(45): https://www.metmuseum.org/art/collection/search/744584 | Met Open Access (public domain, CC0 policy). |
-| Five scenes marked "Illustration": open sea, two ships, the empty shore, a French courtroom, emigrants boarding a ship | AI-generated illustrations made for this video | Ours. They are labelled "Illustration" on screen. They are not historical documents and show no real person's likeness (figures are seen from behind or far away). |
+| Five scenes marked "Illustration" (six labels on screen): the open sea, the two ships, the empty shore, the French courtroom, the emigrants boarding a ship | AI-generated illustrations made for this video | AI-generated for this video; no third-party material. They are labelled "Illustration" on screen. They are not historical documents and show no real person's likeness (figures are seen from behind or far away). |
 
 ### Music
 
