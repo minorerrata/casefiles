@@ -7,8 +7,8 @@ Each video on [Thrilled to Share](https://www.youtube.com/@thrilledtoshare) is c
 | Video | Case file | Video link |
 |---|---|---|
 | Poyais | [poyais/](poyais/README.md) | https://www.youtube.com/shorts/HafdCP2TxAQ |
-| The Keely motor | [keely-motor/](keely-motor/README.md) | Not yet published. |
-| The Vasa retro | [vasa-retro/](vasa-retro/README.md) | Not yet published. |
+| The Keely motor | [keely-motor/](keely-motor/README.md) | https://www.youtube.com/shorts/nc0RSK2ix7A |
+| The Vasa retro | [vasa-retro/](vasa-retro/README.md) | https://www.youtube.com/shorts/5Ur-5N3ob3M |
 
 ## Reporting an error
 

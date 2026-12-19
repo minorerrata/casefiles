@@ -1,6 +1,6 @@
 # Case file: The Keely motor
 
-Video: Not yet published (about 56 seconds). The narration voices are synthetic; every frame says "True story · synthetic voices".
+Video: https://www.youtube.com/shorts/nc0RSK2ix7A (about 56 seconds). The narration voices are synthetic; every frame says "True story · synthetic voices".
 
 Times below are approximate video times (minutes:seconds). "Archive" lines and the red stamps are the factual layer; the "Founder" lines are the satirical voice of a fictional social-media post.
 
