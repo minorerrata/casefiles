@@ -116,7 +116,7 @@ Stamps, gavel, page turns, creaks and interface sounds: Kenney.nl (https://kenne
 3. The World (PRX), 15 Aug 2013, Fred Hocker on the rulers: https://theworld.org/stories/2013/08/15/swedish-preservationists-document-likely-cause-sinking-ancient-sailing-ship
 4. The Irish Times, 16 May 2023: https://www.irishtimes.com/world/europe/2023/05/16/the-vasa-was-one-of-the-most-powerful-ships-in-the-world-for-about-20-minutes
 5. Discover Magazine: https://www.discovermagazine.com/the-vasa-warship-sank-after-only-25-minutes-of-sailing-taking-30-lives-with-47131
-6. Carnegie Mellon University course page, "The Vasa Capsizes" (secondary): https://www.andrew.cmu.edu/course/67-325/vasa.html
+6. Carnegie Mellon University course page, "The Vasa Capsizes" (secondary): https://web.archive.org/web/20250427161858/https://www.andrew.cmu.edu/course/67-325/vasa.html (archived copy; the course site was down on 21 Dec 2026)
 7. Pointer only, not relied on alone: https://en.wikipedia.org/wiki/Vasa_(ship)
 
 A Minor Errata production.
