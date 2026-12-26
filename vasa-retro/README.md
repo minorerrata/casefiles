@@ -1,6 +1,6 @@
 # Case file: The Vasa retro
 
-Video: https://www.youtube.com/shorts/wrZeAVCT_rk (about 75 seconds). The narration voices are synthetic; the end card says "Stamps are sourced. Voices are synthetic. Sources in the description."
+Video: about 75 seconds; not available at the moment. The narration voices are synthetic; the end card says "Stamps are sourced. Voices are synthetic. Sources in the description."
 
 Times below are approximate video times (minutes:seconds). "ARCHIVE" cards and the red stamps are the factual layer; the "Facilitator" lines, the retro board and its sticky notes are the satirical voice of a fictional sprint retrospective. The museum's pages on the inquest and the accident, which returned an error when this file was first written, have moved; we read them on 23 December 2026, and they now carry most of the facts. What still rests on secondary sources is flagged below. One number is marked **Under check**.
 
